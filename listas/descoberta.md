@@ -1,6 +1,6 @@
 # 🔥 CZ Fire — descoberta
 
-Gerado em 2026-11-28T23:42:21.231Z
+Gerado em 2026-11-29T07:29:11.262Z
 
 Índice: 28957 filmes · 12067 séries
 ```
@@ -35,19 +35,19 @@ Z	104	39	0
 ```
 Servidores: 20 · letras: 27 · categorias: 6161 · fichas: 38147
 
-### canais: catalogo.txt (214)
+### canais: catalogo.txt (153)
 ```
-canal: A&E
-categoria: Documentários
-logo: https://img.faz-o-eli.online/ae.png
-fonte: https://live.lixe.net/hls/g7/A%26E%20TV/index.m3u8
+canal: Adult Swim
+categoria: Variedades
+logo: https://img.faz-o-eli.online/adultswim.png
+fonte: https://live.lixe.net/hls/g4/Adult%20Swim%20TV/index.m3u8
 qualidade: HD
-fonte: https://eitvplay.appmembers.com.br/event60/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
-qualidade: HD · 1280x720
-fonte: https://video39.mais.uol.com.br/live/267.mpd
-qualidade: HD · 1280x720
-chave: 74481194bf32774e0cb44a1d71d6cc19:4bfd25bc9419f1c71e3ee8e6bf5ccf2a
-fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth2311oq80soveui6lkbi2iza2zf.cdn8embed.xyz/aee/index.m3u8
-qualidade: FHD
+canal: AMC
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/amc.png
+fonte: https://live.lixe.net/hls/g4/AMC%20HD%20TV/index.m3u8
+qualidade: HD
+canal: Animal Planet
+categoria: Documentários
 ```
 
