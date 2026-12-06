@@ -1,6 +1,6 @@
 # 🔥 CZ Fire — descoberta
 
-Gerado em 2026-12-05T20:30:42.233Z
+Gerado em 2026-12-06T07:35:15.956Z
 
 Índice: 32540 filmes · 13831 séries
 ```
@@ -35,7 +35,7 @@ Z	110	46	0
 ```
 Servidores: 22 · letras: 27 · categorias: 6946 · fichas: 40158
 
-### canais: catalogo.txt (326)
+### canais: catalogo.txt (353)
 ```
 canal: 24H Animes
 categoria: 24 Horas
