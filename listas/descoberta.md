@@ -1,6 +1,6 @@
 # 🔥 CZ Fire — descoberta
 
-Gerado em 2026-12-18T22:00:17.475Z
+Gerado em 2026-12-19T05:14:30.233Z
 
 Índice: 29998 filmes · 11772 séries
 ```
