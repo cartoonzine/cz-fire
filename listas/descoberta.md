@@ -1,6 +1,6 @@
 # 🔥 CZ Fire — descoberta
 
-Gerado em 2026-12-26T21:50:55.205Z
+Gerado em 2026-12-27T05:46:43.363Z
 
 Índice: 30288 filmes · 11372 séries
 ```
@@ -33,59 +33,47 @@ Y	40	81	0
 Z	106	39	0
 
 ```
-Servidores: 22 · letras: 27 · categorias: 0 · fichas: 37851
+Servidores: 22 · letras: 27 · categorias: 0 · fichas: 0
 
-- ❌ series-#-0.txt não abriu
-- ❌ series-#-1.txt não abriu
-- ❌ series-A-0.txt não abriu
-- ❌ series-A-1.txt não abriu
-- ❌ series-A-10.txt não abriu
-- ❌ series-A-11.txt não abriu
-- ❌ series-A-12.txt não abriu
-- ❌ series-A-2.txt não abriu
-- ❌ series-A-3.txt não abriu
-- ❌ series-A-4.txt não abriu
-- ❌ series-A-5.txt não abriu
-- ❌ series-A-7.txt não abriu
-- ❌ series-A-8.txt não abriu
-- ❌ series-A-9.txt não abriu
+- ❌ filmes-#.txt não abriu
+- ❌ series-#.txt não abriu
+- ❌ filmes-A.txt não abriu
+- ❌ series-A.txt não abriu
 - ❌ filmes-B.txt não abriu
 - ❌ series-B.txt não abriu
 - ❌ filmes-C.txt não abriu
 - ❌ series-C.txt não abriu
+- ❌ filmes-D.txt não abriu
 - ❌ series-D.txt não abriu
 - ❌ filmes-E.txt não abriu
 - ❌ series-E.txt não abriu
 - ❌ filmes-F.txt não abriu
-- ❌ series-F-0.txt não abriu
-- ❌ series-F-1.txt não abriu
-- ❌ series-F-2.txt não abriu
+- ❌ series-F.txt não abriu
 - ❌ filmes-G.txt não abriu
-- ❌ series-G-0.txt não abriu
-- ❌ series-G-2.txt não abriu
-- ❌ series-H-1.txt não abriu
-- ❌ series-H-2.txt não abriu
+- ❌ series-G.txt não abriu
+- ❌ filmes-H.txt não abriu
+- ❌ series-H.txt não abriu
 - ❌ filmes-I.txt não abriu
 - ❌ series-I.txt não abriu
 - ❌ filmes-J.txt não abriu
-- ❌ series-J-0.txt não abriu
-- ❌ series-J-1.txt não abriu
+- ❌ series-J.txt não abriu
 - ❌ filmes-K.txt não abriu
 - ❌ series-K.txt não abriu
 - ❌ filmes-L.txt não abriu
 - ❌ series-L.txt não abriu
+- ❌ filmes-M.txt não abriu
 - ❌ series-M.txt não abriu
 - ❌ filmes-N.txt não abriu
 - ❌ series-N.txt não abriu
+- ❌ filmes-O.txt não abriu
 - ❌ series-O.txt não abriu
 - ❌ filmes-P.txt não abriu
-- ❌ series-P-0.txt não abriu
-- ❌ series-P-2.txt não abriu
-- ❌ series-P-3.txt não abriu
-- ❌ series-P-4.txt não abriu
+- ❌ series-P.txt não abriu
+- ❌ filmes-Q.txt não abriu
 - ❌ series-Q.txt não abriu
 - ❌ filmes-R.txt não abriu
 - ❌ series-R.txt não abriu
+- ❌ filmes-S.txt não abriu
 - ❌ series-S.txt não abriu
 - ❌ filmes-T.txt não abriu
 - ❌ series-T.txt não abriu
@@ -96,11 +84,13 @@ Servidores: 22 · letras: 27 · categorias: 0 · fichas: 37851
 - ❌ filmes-W.txt não abriu
 - ❌ series-W.txt não abriu
 - ❌ filmes-X.txt não abriu
-- ❌ series-X-0.txt não abriu
+- ❌ series-X.txt não abriu
 - ❌ filmes-Y.txt não abriu
 - ❌ series-Y.txt não abriu
 - ❌ filmes-Z.txt não abriu
-- ❌ series-Z-0.txt não abriu
+- ❌ series-Z.txt não abriu
+- ❌ redeflix/links-animes.txt não abriu
+- ❌ redeflix/links-doramas.txt não abriu
 - ❌ novelinhas.txt não abriu
 ### canais: catalogo.txt (392)
 ```
