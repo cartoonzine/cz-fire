@@ -1,6 +1,34 @@
 {
- "geradoEm": "2026-12-27T05:46:45.951Z",
+ "geradoEm": "2026-12-27T13:18:26.592Z",
  "categorias": {
+  "filmes": {
+   "itens": 28212,
+   "partes": 1
+  },
+  "kids": {
+   "itens": 46900,
+   "partes": 1
+  },
+  "series": {
+   "itens": 163658,
+   "partes": 3
+  },
+  "animes": {
+   "itens": 62889,
+   "partes": 1
+  },
+  "doramas": {
+   "itens": 20073,
+   "partes": 1
+  },
+  "novelas": {
+   "itens": 83000,
+   "partes": 2
+  },
+  "novelinhas": {
+   "itens": 35922,
+   "partes": 1
+  },
   "canais": {
    "itens": 392,
    "partes": 1
