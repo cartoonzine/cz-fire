@@ -20,8 +20,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const FILMES_BASE = process.env.FIRE_FILMES || 'https://filmes-saimo.pages.dev';
-const CANAIS_BASE = process.env.FIRE_CANAIS || 'https://canais-saimo.pages.dev';
+const FILMES_BASE = process.env.FIRE_FILMES || 'https://mix-filmes.pages.dev';
+const CANAIS_BASE = process.env.FIRE_CANAIS || 'https://mix-canais.pages.dev';
 const PROXY_URL = process.env.FIRE_PROXY || 'https://play.saimotv.com/api/proxy';
 const SIMULAR = process.argv.includes('--simular');
 const SAIDA = path.join(RAIZ, 'listas');
