@@ -13,8 +13,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 20 }
+        with: { node-version: 22 }
       - run: node tools/fire.mjs
+        env:
+          # endereços das bases: troque em Settings → Secrets and variables → Actions → Variables (sem mexer no código)
+          FIRE_FILMES: ${{ vars.FIRE_FILMES }}
+          FIRE_CANAIS: ${{ vars.FIRE_CANAIS }}
+          FIRE_PROXY: ${{ vars.FIRE_PROXY }}
       - name: Publicar listas
         run: |
           git config user.name "github-actions[bot]"
