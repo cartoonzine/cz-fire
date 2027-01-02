@@ -39,13 +39,16 @@ export function categoriaDe(arquivo, padrao) {
     return padrao || 'outros';
 }
 
+export const ultimoErro = { url: '', motivo: '' };
+const MOTIVO = { 404: 'não existe (404): o endereço está errado ou mudou', 403: 'bloqueado (403)', 522: 'site fora do ar (522)', 521: 'site fora do ar (521)', 530: 'site fora do ar (530)' };
 async function baixar(url) {
     for (let i = 0; i < 3; i++) {
         try {
             const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (cz-fire)' } });
-            if (r.status === 404) return null;
             if (r.ok) return await r.text();
-        } catch (e) { /* tenta de novo */ }
+            Object.assign(ultimoErro, { url, motivo: MOTIVO[r.status] || ('respondeu ' + r.status) });
+            if (r.status === 404) return null;
+        } catch (e) { Object.assign(ultimoErro, { url, motivo: 'não conectou (' + ((e.cause && e.cause.code) || e.message) + ')' }); }
         await new Promise(r => setTimeout(r, 1500 * (i + 1)));
     }
     return null;
@@ -374,7 +377,11 @@ async function main() {
 
     // índice: servidores + quantos filmes/séries por letra
     const indTxt = await pegar('indice.txt');
-    if (!indTxt) { console.error('🛑 indice.txt não abriu — as listas antigas ficam.'); process.exit(1); }
+    if (!indTxt) {
+        console.error(`🛑 indice.txt não abriu — as listas antigas ficam.\n   ${ultimoErro.url || FILMES_BASE + '/indice.txt'} → ${ultimoErro.motivo || 'veio vazio ou uma página HTML'}`);
+        console.error('   Para trocar o endereço sem mexer no código: GitHub → Settings → Secrets and variables → Actions → Variables → FIRE_FILMES / FIRE_CANAIS.');
+        process.exit(1);
+    }
     const bases = {}, letras = [];
     for (const l of indTxt.split(/\r?\n/)) {
         const s = l.trim(); if (!s) continue;
